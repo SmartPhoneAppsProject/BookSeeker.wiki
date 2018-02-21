@@ -16,3 +16,16 @@ Examples
 
             fix/hogeHoge
 
+## 開発手順について
+
+- Issueを立てる
+- Issueに関連したPull Request
+- レビュー
+
+Pull Request(PR)とIssueを関連づけてください。
+Pull Requestのtitleまたはdescriptionでは特定の記法(`close, fix, resolve, closes...`)に沿うことでPRをマージすると同時にIssueをクローズすることができます。
+
+e.g. `登録画面の追加 close #3`
+
+[Closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/)
+
