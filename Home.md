@@ -19,7 +19,9 @@ Examples
 ## 開発手順について
 
 - Issueを立てる
-- Issueに関連したPull Request
+- Issueを関連付けたPull Requestをたてる
+  - 作業中なら「WIP」
+  - 作業が完了したなら「レビュー依頼」
 - レビュー
 
 Pull Request(PR)とIssueを関連づけてください。
